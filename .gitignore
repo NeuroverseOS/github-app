@@ -1,0 +1,10 @@
+# The GitHub App's private key — NEVER commit this. Store it in a secret
+# manager and hand it to the Bevia backend out of band.
+*.pem
+*.p12
+*.key
+
+# Local env / secrets
+.env
+.env.*
+!.env.example

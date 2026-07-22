@@ -1,0 +1,19 @@
+{
+  "name": "Bevia",
+  "description": "Bevia is a read-only continuity sensor for your repositories. It observes your commits, pull requests, and issues so your work becomes part of your Bevia map — it never writes to your code. Provider-agnostic: Bevia reads across GitHub and every other surface where your thinking lives.",
+  "url": "https://bevia.co",
+  "public": true,
+  "redirect_url": "https://bevia.co/github/app/created",
+  "setup_url": "https://bevia.co/github/app/installed",
+  "setup_on_update": true,
+  "hook_attributes": {
+    "active": false
+  },
+  "default_events": [],
+  "default_permissions": {
+    "metadata": "read",
+    "contents": "read",
+    "pull_requests": "read",
+    "issues": "read"
+  }
+}
